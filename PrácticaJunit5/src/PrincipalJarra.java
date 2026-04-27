@@ -4,6 +4,12 @@ public class PrincipalJarra {
 
     private static Scanner teclado = new Scanner(System.in);
 
+    /**
+     * Clase principal del programa
+     * @author noe
+     * @version 1.0
+     */
+    
     public static void main(String[] args) {
 
         Jarra jarraA, jarraB;
